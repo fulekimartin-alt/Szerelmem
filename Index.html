@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Szerelmemnek 💌</title>
+<style>
+body {
+  margin:0;padding:0;
+  background: radial-gradient(ellipse at bottom,#09122b 0%,#000 100%);
+  color:white;
+  font-family:"Poppins",sans-serif;
+  overflow-x:hidden;
+}
+.stars{
+  position:absolute;width:100%;height:100%;
+  background:url('https://www.transparenttextures.com/patterns/stardust.png');
+  opacity:0.3;animation:twinkle 8s infinite alternate;
+}
+@keyframes twinkle{from{opacity:0.3;}to{opacity:0.6;}}
+.container{text-align:center;padding:40px 12px;}
+button{
+  background:rgba(255,255,255,0.1);border:2px solid white;
+  color:white;font-size:1.2em;padding:12px 25px;border-radius:30px;
+  cursor:pointer;transition:0.3s;
+}
+button:hover{background:white;color:black;}
+.letter{
+  max-width:600px;margin:0 auto;text-align:left;line-height:1.6em;
+  font-size:1em;opacity:0;transition:all 2s ease;
+}
+.letter.show{opacity:1;}
+img{width:90%;max-width:400px;border-radius:15px;margin:20px auto;
+  display:block;box-shadow:0 0 15px rgba(255,255,255,0.3);}
+footer{text-align:center;font-style:italic;margin-top:40px;font-size:1.1em;}
+</style>
+</head>
+<body>
+<div class="stars"></div>
+
+<div class="container">
+  <h1>💫 Van valami, amit el szeretnék mondani neked...</h1>
+  <button onclick="showLetter()">Olvasd el, szerelmem 💌</button>
+
+  <div id="letter" class="letter">
+
+<p><b>Mit is mondhatnék, hogyan is kezdjem el?</b> Talán egy „Szia”, mint mikor először beszélgettünk...</p>
+<p>Az a nap, amikor először megláttam a profilod, valahogy más volt. Nem értettem miért, de most már tudom. Az az érzés volt bennem, ami halkan megszólalt: „Kell nekem.”</p>
+
+<img src="https://imgur.com/a/79Zteax">
+
+<p>Az a nap, amikor először megláttalak... ahogy sétáltál felém a parkolóban, abban a szürke, szeles időben – hirtelen minden megállt, és csak fényt és napsugarakat éreztem. A legelső ölelésünk után ott, a parkolóban már nem éreztem hideget – csak melegséget. Aztán megszólalt bennem valami halk, de erős: „Hazaértem.”</p>
+
+<p>Melletted otthon vagyok. Megtanítottál szeretni, megtanítottál, mi az, amikor valaki igazán büszke rám.</p>
+
+<p><b>2025. november 22.</b> – amikor először éreztem az illatod, az ölelésed, az első csókod. Amikor feltettem a kérdést, „Lennél a barátnőm?” és te igent mondtál.</p>
+
+<img src="https://imgur.com/a/79Zteax">
+
+<p>Az első szeretlek, az első képek, az első emlékek... mintha tegnap lettek volna.</p>
+
+<img src="https://imgur.com/a/79Zteax" alt="Első közös képünk ❤️">
+
+<p>Szerelmem, annyi hibám ellenére is mindig támogattál és szerettél. Büszke voltál, amikor más csalódott bennem. Megvigasztaltál, megnevettettél, mindig mellettem voltál.</p>
+
+<p>Most rajtam a sor. Hibáztam, és tudom, fájdalmat is okoztam. De soha nem akartalak bántani – most is csak szeretni akarlak.</p>
+
+<p>Nem vagyok tökéletes, de tiszta szívemből tudok szeretni – és ezt akarom átadni neked minden alkalommal.</p>
+
+<p>Lehet, hogy hibázom még, de azt megígérem, hogy mindig melletted állok – a bajban, a jóban, az esőben, a hóban, bármikor.</p>
+
+<p>Nem tudok annyi oldalt írni, amin elmondhatnám, mennyire szeretlek.</p>
+
+<p>Hiányzol. Szeretnélek átölelni, és a szemedbe mondani, mennyire szeretlek.  
+Te vagy a legszebb csillag az égen, a legdrágább, legédesebb teremtés.  
+Minden nap megnézem a képeinket, és újra rájövök, mennyire szerencsés vagyok, hogy te vagy nekem.</p>
+
+<p><b>Köszönöm, hogy vagy nekem. Szükségem van rád minden nap, minden órában.</b></p>
+
+<footer>💖 Szeretlek ma. Szeretlek holnap. Szeretlek mindennap. 💖</footer>
+  </div>
+</div>
+
+<!-- YouTube zene -->
+<div style="display:none;" id="music">
+  <iframe width="0" height="0"
+  src="https://www.youtube.com/embed/9b8erWuBA44?autoplay=1"
+  title="Bruno Mars - Marry You" frameborder="0"
+  allow="autoplay"></iframe>
+</div>
+
+<script>
+function showLetter(){
+  document.getElementById('letter').classList.add('show');
+  document.getElementById('music').style.display='block';
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+</body>
+</html>
